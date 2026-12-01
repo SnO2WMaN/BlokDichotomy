@@ -84,6 +84,13 @@ lake build BlokDichotomy --wfail
 
 ## Mathematical notes
 
+An S4 extension has continuum degree exactly when some of its axioms define
+its Kripke frames and admit a binary tree of choices among formulas valid on
+those frames, with every finite path preserving the indicated omissions. The
+informal proof also shows that every uncountable degree is the continuum and
+applies the criterion to the single-axiom extension $\mathsf{S4}+\neg\phi_r$.
+[A criterion for continuum degree in NExt S4](S4ContinuumCriterion.md)
+
 [Continuum many Kripke-complete S4 extensions of continuum degree](ContinuumManyDegreeContinuum.md)
 is a Lean-checked proof using the general frames described in
 [The indexed S4 construction](Construction.md). Splitting its indices into even and odd numbers gives
