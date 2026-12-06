@@ -84,6 +84,14 @@ lake build BlokDichotomy --wfail
 
 ## Mathematical notes
 
+Let $C$ be the logic of the Kripke frames validating an S4 extension. Among
+the sublogics of $C$ maximal for omitting one of its formulas, retain those
+with the same frames. The degree is finite exactly when this poset is finite,
+and then equals the number of its antichains. Countably infinite degree has a
+criterion using ordinal ranks on trees of finite formula choices. The proof
+also gives degree one whenever all validating finite rooted frames have
+width at most two. [Finite and countably infinite Kripke degrees](S4CountableDegrees.md)
+
 An S4 extension has continuum degree exactly when some of its axioms define
 its Kripke frames and admit a binary tree of choices among formulas valid on
 those frames, with every finite path preserving the indicated omissions. The

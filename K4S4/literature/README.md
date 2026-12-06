@@ -27,3 +27,19 @@ documents should remain local and should be cited without reproducing long passa
   via the Subdivision Construction,” arXiv:2511.19747v2, 2026. The discussion
   after Definition 4.24 gives degree one in NExt K4 for logics of finite
   depth. [Preprint](https://arxiv.org/html/2511.19747v2#S4)
+
+## Sources for finite and countably infinite degrees
+
+- Kit Fine, “Logics containing K4. Part I,” *Journal of Symbolic Logic* 39
+  (1974), 31–42. Section 6 proves Kripke completeness for each transitive
+  logic containing a finite-width axiom. [Published article](https://doi.org/10.2307/2272340)
+- Marcus Kracht, “Splittings and the finite model property,” *Journal of
+  Symbolic Logic* 58 (1993), 139–157. The width-two case in §D describes
+  $\mathsf{S4}.I_2$ by splittings at finite frames of width greater than two.
+  [Author's copy, p. 16](https://wwwhomes.uni-bielefeld.de/mkracht/html/split-fmp.pdf#page=16) · [Published article](https://doi.org/10.2307/2275330)
+- Guram Bezhanishvili, Nick Bezhanishvili and Tommaso Moraschini, “Degrees
+  of the finite model property: The Antidichotomy Theorem,” *Journal of
+  Mathematical Logic*, published online in 2025. Theorem 5.1 constructs the
+  countable-cardinal examples above the Kuznetsov–Gerčiu logic. Proposition
+  7.7 and Corollary 7.4 transfer results on finite frames to modal logic.
+  [Author version](https://arxiv.org/html/2307.07209v2) · [Published article](https://doi.org/10.1142/S0219061325500060)
